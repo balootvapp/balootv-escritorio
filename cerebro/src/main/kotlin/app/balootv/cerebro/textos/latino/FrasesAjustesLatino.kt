@@ -1,0 +1,47 @@
+package app.balootv.cerebro.textos.latino
+
+import app.balootv.cerebro.ajustes.ConfiguracionAvanzada.Grupo
+import app.balootv.cerebro.ajustes.SeccionAjustes
+import app.balootv.cerebro.textos.FrasesAjustes
+
+open class FrasesAjustesLatino : FrasesAjustes() {
+    override fun otraVezParaRestablecer(tactil: Boolean): String = "${if (tactil) "Toca" else "Presiona"} otra vez para restablecer"
+    override fun otraVezParaQuitarla(tactil: Boolean): String = "${if (tactil) "Toca" else "Presiona"} otra vez para quitarla"
+    override fun otraVezParaQuitarlo(tactil: Boolean): String = "${if (tactil) "Toca" else "Presiona"} otra vez para quitarlo"
+    override fun otraVezParaBorrarlo(tactil: Boolean): String = "${if (tactil) "Toca" else "Presiona"} otra vez para borrarlo"
+    override fun ayudaFilas(tactil: Boolean): String = "Qué filas aparecen y en qué orden. ${if (tactil) "Toca" else "Presiona"} una fila para mostrarla u ocultarla, y los botones de su derecha para cambiarla de lugar."
+    override fun ayudaTematicas(tactil: Boolean): String = "${if (tactil) "Toca" else "Presiona"} para mostrar u ocultar la fila. Al mostrarla aparece también en la lista superior, donde se cambia de lugar."
+    override fun colaApuntar(que: String): String = "Guardar en Mi lista: $que"
+    override val anadir: String get() = "Agregar"
+    override val explicacionSubtitulos: String get() = "BalooTV trae una fuente de subtítulos de serie. Puedes agregar otras pegando su dirección, la que da la página de cada una; algunas piden antes una clave gratuita que pone cada persona. Se pregunta a todas a la vez y de ellas solo se usan los subtítulos."
+    override val avisoDireccionDeSubtitulos: String get() = "Pega la dirección entera, tal cual te la da su página. Antes de agregarla se verifica que dé subtítulos."
+    override val comprobandoDireccion: String get() = "Verificando la dirección…"
+    override val ningunaVale: String get() = "Ninguna sirve para tus servicios"
+    override val letra: String get() = "Tamaño de la letra de los menús, Ajustes, la ficha y las listas de enlaces. Los pósteres y la descripción tienen su propio ajuste."
+    override val carteles: String get() = "Pósteres"
+    override val tamanoDeLosCarteles: String get() = "Tamaño de los pósteres"
+    override val datosDelCartel: String get() = "Datos del póster"
+    override val cartel: String get() = "Póster"
+    override val cartelesRestablecidos: String get() = "Pósteres restablecidos"
+    override val notas: String get() = "Calificaciones"
+    override val anadirMasWebs: String get() = "Agregar más sitios"
+    override val queNota: String get() = "Calificación visible"
+    override val notaDeCadaWeb: String get() = "Calificación de cada sitio"
+    override val sitio: String get() = "Lugar"
+    override val tusWebs: String get() = "Tus sitios"
+    override val generoNotaYAno: String get() = "Género, calificación y año"
+    override val comprobandoClave: String get() = "Verificando la clave…"
+    override val alPulsarReproducir: String get() = "Al presionar Reproducir"
+    override val ayudaGuardarCopia: String get() = "Guarda en un archivo qué pasa al presionar Reproducir, los idiomas y los enlaces descartados. Sirve en BalooTV para cualquier dispositivo. Las claves, las fuentes y la cuenta no van en ella."
+    override val copiaNoVale: String get() = "Ese archivo no es una copia de los ajustes de BalooTV. No se cambió nada."
+    override val copiaSinGuardar: String get() = "No se pudo guardar la copia. Vuelve a intentarlo."
+    override val copiaSinCargar: String get() = "No se pudo cargar la copia. Vuelve a intentarlo."
+    override fun ayudaSiguienteAutomatico(tactil: Boolean): String = "Al llegar a los créditos, el siguiente episodio empieza solo a los 10 segundos. Presiona ${if (tactil) "Atrás" else "Esc"} para cancelarlo."
+    override val difuminarSinVer: String get() = "Difumina la imagen de los episodios sin ver para evitar spoilers."
+    override val restablecerFilas: String get() = "Vuelve a las filas y al orden predeterminados."
+    override fun respuestasSinGuardar(motivo: String): String = "No se pudieron guardar: $motivo"
+    override val explicaDescargas: String get() = "1080p ocupa mucho menos y en una pantalla de este tamaño casi no se ve la diferencia; «La mejor» puede descargar 4K de 20 GB o más."
+    override val descripcionMovil: String get() = "BalooTV en el celular y la tablet."
+    override val queCambiaLaAplicacionEnOriginal: String get() = "Cambia los textos de BalooTV y, en versión original, también los subtítulos, los títulos, los pósteres y las plataformas."
+    override val queCambiaElContenido: String get() = "Cambia el audio que se busca, los títulos, las sinopsis, los pósteres y las plataformas. En versión original, cada título suena en su idioma, y los subtítulos y lo demás van en el de la aplicación."
+}
